@@ -86,7 +86,7 @@ export default function Charts() {
       </ChartCard>
       <ChartCard title="Spending Breakdown">
         {pieData.length === 0 ? (
-          <div className="flex items-center justify-center h-full text-gray-400">
+          <div className=" items-center justify-center h-full text-gray-400">
             No expense data
           </div>
         ) : (
