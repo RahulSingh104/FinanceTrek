@@ -1,27 +1,3 @@
-// import {create} from 'zustand';
-
-// export const useFinanceStore = create((set, get) => ({
-//     role:"viewer",
-//     filters :{search:"",type:"all",category:"all"},
-//     transactions:JSON.parse(localStorage.getItem("ts")) || [],
-
-//     setRole : (role) =>set({role}),
-//     setFilters : (filters) =>set({filters}),
-
-//     addTransaction:(tx)=>{
-//         const updated = [...get().transactions,{...tx,id:Date.now()}];
-//         localStorage.setItem("tx",JSON.stringify(updated));
-//         set({transactions:updated});
-//     },
-
-//     deleteTransaction:(id) =>{
-//         const updated = get().transactions.filter((t)=> t.id !== id);
-//         localStorage.setItem("tx",JSON.stringify(updated));
-//         set({transactions:updated});
-//     },
-// }))
-
-
 import { create } from "zustand";
 
 const getData = () => {
