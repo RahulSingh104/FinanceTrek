@@ -1,17 +1,3 @@
-// import { useFinanceStore } from "../store/useFinanceStore";
-
-// export default function Insights() {
-//   const { transactions } = useFinanceStore();
-
-//   const totalExpense = transactions.reduce((sum, t) => t.type === "expense" ? sum + t.amount : sum, 0);
-
-//   return (
-//     <div className="bg-white p-4 rounded-xl shadow">
-//       <p>{totalExpense > 20000 ? "⚠️ High Spending" : "✅ Good Control"}</p>
-//     </div>
-//   );
-// }
-
 import { useFinanceStore } from "../store/useFinanceStore";
 import { useMemo } from "react";
 
